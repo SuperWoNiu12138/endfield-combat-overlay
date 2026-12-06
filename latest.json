@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "本次更新新增识别小刻，并修正手柄界面下 4 号位的头像位置。\n\n- 新增干员小刻（Kay）：浮窗能认出她，显示她的头像、战技和终结技。米米诺（Mimino）的技能图标维基上还没有，暂时认不出，之后的版本补上。\n- 修复用手柄时，浮窗上 4 号位的干员头像偏右，现在和其他位置一样居中。\n\n### 安装和使用\n\n1. 已经装了 0.2.3 的，托盘菜单里会出现「更新到 v0.2.4」，点一下就行。也可以下载下方附件中的 `endmin-terminal_0.2.4_x64-setup.exe` 覆盖安装，布局和排轴会保留。\n2. 从开始菜单启动「管理员终端」，管理员权限提示选择“是”，然后打开终末地。游戏用全屏或窗口化都可以。\n3. 按 `Ctrl+F9` 调整浮窗，再按一次锁定；`Ctrl+F10` 隐藏或显示浮窗，`Ctrl+F11` 切换布局，`Ctrl+F12` 单独隐藏排轴。排轴和配装从托盘菜单的「排轴」里打开。\n\n程序仅支持 Windows x64。",
-  "pub_date": "2026-12-04T12:23:52.187Z",
+  "version": "0.2.5",
+  "notes": "本次更新修复手柄模式的终结技识别，并增加独立的连携条设置。\n\n- 修复 16:9 手柄战斗界面中终结技充能读成零、白色终结技亮满后仍未显示就绪的问题。用 1080p 四人队录像核对了白色和黄色终结技，原有 21:9 四人队样本也通过回归。手柄模式的排轴和非四人队伍仍有原有使用限制。\n- 按 `Ctrl+F9` 进入布局编辑，选中「干员」模块或拆分后的任一干员，可独立调整连携条的长度、粗细和与上方图标的间距。调整应用到当前布局，旧布局会保留原来的连携条尺寸。\n\n### 安装和更新\n\n已安装的用户可从托盘菜单更新，也可下载 `endmin-terminal_0.2.5_x64-setup.exe` 双击覆盖安装。初次安装后，从开始菜单启动「管理员终端」即可。支持 Windows x64。",
+  "pub_date": "2026-12-06T02:48:42.097Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSWhDT01YOFZwai80ZmRrWU80VHkyN0xybGFBeW80V2VrMGFjdGZ0ejVNRzg2UU12SEdyT1RoQU5rQzhYWVRmVTdXRzcyZzU5YlpmVGlIV3VJQmlZTWg2OVR2U1k0UVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3MDMxCWZpbGU6566h55CG5ZGY57uI56uvXzAuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNApMV1VHbjlheWtPMDFaOUpJN1dSTDVHa05Wak1razJsekFVQkVEeEpzMkcwNm15Q0JYOFJiT1RSTHpCTFd3bkNSb0RTLzVuRU0zc1hiMmxZTCtxTEFEUT09Cg==",
-      "url": "https://cnb.cool/feifeifox-toolbox/endfield-combat-overlay/-/releases/download/v0.2.4/endmin-terminal_0.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSWhDT01YOFZwajZDelJVenpQOEtpREhNcGZ1SU9NNktkcytyREI1NFBYNHRBN1AxVDd4UVQzT2ZqbDB2cmQxM3VBUmJGeTZzNVBKb0p6S1RCZEtKdEdDS29BYUpUYVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI1MzIxCWZpbGU6566h55CG5ZGY57uI56uvXzAuMi41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNQoya3g0MVgxYW83Qk5HRjZ6dnNicTZRL0o5RVRIYkxXajcxclpwVkFET2dkMzdvSHZwakppU29NNkJOQ0o2SWtWWnlYNlhGZ3NoL3dqYzhkMVpoSERDZz09Cg==",
+      "url": "https://cnb.cool/feifeifox-toolbox/endfield-combat-overlay/-/releases/download/v0.2.5/endmin-terminal_0.2.5_x64-setup.exe"
     }
   }
 }
